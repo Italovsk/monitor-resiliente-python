@@ -1,0 +1,36 @@
+
+--- Verificação em: Mon Feb  2 14:56:56 2026 ---
+https://www.google.com: ONLINE
+https://github.com: ONLINE
+https://www.amazon.com.br: ERRO 503
+https://um-site-que-nao-existe.com: INDISPONÍVEL
+
+--- Verificação em: Mon Feb  2 14:57:38 2026 ---
+https://www.google.com: ONLINE
+https://github.com: ONLINE
+https://www.amazon.com.br: ERRO 503
+https://um-site-que-nao-existe.com: INDISPONÍVEL
+
+--- Verificação em: Mon Feb  2 14:58:39 2026 ---
+https://www.google.com: ONLINE
+https://github.com: ONLINE
+https://www.amazon.com.br: ONLINE
+https://um-site-que-nao-existe.com: INDISPONÍVEL
+
+--- Verificação em: Mon Feb  2 14:59:41 2026 ---
+https://www.google.com: ONLINE
+https://github.com: ONLINE
+https://www.amazon.com.br: ERRO 503
+https://um-site-que-nao-existe.com: INDISPONÍVEL
+
+--- Verificação em: Mon Feb  2 15:00:11 2026 ---
+https://www.google.com: ONLINE
+https://github.com: ONLINE
+https://www.amazon.com.br: ONLINE
+https://um-site-que-nao-existe.com: INDISPONÍVEL
+
+--- Verificação em: Mon Feb  2 15:24:53 2026 ---
+https://www.google.com: ONLINE
+https://github.com: ONLINE
+https://www.amazon.com.br: ERRO 503
+https://um-site-que-nao-existe.com: INDISPONÍVEL
